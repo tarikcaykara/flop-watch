@@ -14,9 +14,9 @@ continuously, from the outside:
 It keeps the history in Prometheus and shows it in Grafana. Every signal about FLOP is labelled as
 **measured** (by flop-watch), **reported** (by a FLOP service) or **derived** (by a rule).
 
-> **Status: pre-alpha.** The collector, the Prometheus rules and the Grafana dashboard run as one
-> Docker Compose stack, which you can host yourself with the guide below. A public instance and the
-> v0.1.0 release come next. See the
+> **Status: v0.1.0, the first release.** The collector, the Prometheus rules and the Grafana
+> dashboard run as one Docker Compose stack, which you can host yourself with the guide below.
+> See the [releases](https://github.com/tarikcaykara/flop-watch/releases) and the
 > [milestones](https://github.com/tarikcaykara/flop-watch/milestones).
 
 flop-watch is a community project. It is not affiliated with or endorsed by FLOP Labs.
