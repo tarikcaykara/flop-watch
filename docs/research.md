@@ -526,5 +526,5 @@ Findings:
   often does it happen?
 - **Welcome.** Would FLOP Labs welcome an independent public monitor, or prefer a different
   endpoint or cadence?
-- **Grafana hardening.** The exact anonymous-access settings for the public dashboard are to be
-  confirmed in M3 against the pinned Grafana version.
+- **Grafana hardening.** Resolved in M3: the settings are in architecture §11, and the stack e2e
+  checks them against the pinned Grafana 13.3.2.

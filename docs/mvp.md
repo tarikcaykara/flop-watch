@@ -1,8 +1,8 @@
 # flop-watch — MVP definition
 
-Status: proposal, pending approval. Research date: 2026-11-25. Evidence and sources are in
-[research.md](research.md); the design is in [architecture.md](architecture.md). Tags follow the
-convention in research.md §1.
+Status: approved, delivered in v0.1.0, whose release notes check every §6 criterion. Research date:
+2026-11-25. Evidence and sources are in [research.md](research.md); the design is in
+[architecture.md](architecture.md). Tags follow the convention in research.md §1.
 
 ## 1. Problem statement
 

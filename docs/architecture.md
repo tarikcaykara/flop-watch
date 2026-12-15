@@ -1,8 +1,8 @@
 # flop-watch — architecture
 
-Status: proposal, pending approval. Evidence: [research.md](research.md). Scope: [mvp.md](mvp.md).
-Every choice below is a `[Decision]` with its reason. Where the 2026-11-25 PoC changed the plan
-approved before the research, the change is marked **(PoC-driven)**.
+Status: approved, implemented in v0.1.0. Evidence: [research.md](research.md).
+Scope: [mvp.md](mvp.md). Every choice below is a `[Decision]` with its reason. Where the 2026-11-25
+PoC changed the plan approved before the research, the change is marked **(PoC-driven)**.
 
 ## 1. Overview
 
