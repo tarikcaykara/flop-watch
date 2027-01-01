@@ -24,11 +24,11 @@
 		"audit:deps": "pnpm audit --audit-level=moderate"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.9",
-		"@types/node": "^24.19.4",
+		"@biomejs/biome": "^2.6.12",
+		"@types/node": "^24.19.5",
 		"@types/ws": "8.18.2",
-		"typescript": "^7.0.2",
-		"ws": "8.23.0"
+		"typescript": "^7.1.2",
+		"ws": "8.23.4"
 	},
 	"dependencies": {
 		"@prometheus-io/client": "0.16.1"
