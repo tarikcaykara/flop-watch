@@ -14,7 +14,7 @@ services:
     # Not published: Prometheus scrapes it on the Compose network.
 
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     command:
       - --config.file=/etc/prometheus/prometheus.yml
       - --storage.tsdb.path=/prometheus
@@ -34,7 +34,7 @@ services:
     # Not published: only Grafana queries it.
 
   grafana:
-    image: grafana/grafana:13.3.2
+    image: grafana/grafana:13.4.1
     depends_on:
       - prometheus
     environment:
